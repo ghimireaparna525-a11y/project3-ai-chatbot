@@ -1,8 +1,8 @@
 # Project 3 – Citizen Support Chatbot (AI Powered)
 
-**Portfolio Part b – Complex AI Project**  
-**Author:** [Your Name]  
-**Date:** April 2026  
+**Portfolio Part b **  
+**Author:** Aparna Ghimire 
+**Date:** March 2026  
 **University:** University of Bradford  
 
 ---

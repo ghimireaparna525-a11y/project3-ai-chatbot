@@ -1,8 +1,8 @@
 # ============================================================
 # Citizen Support Chatbot – AI Powered (Hugging Face API)
-# Project 3 of 3 – Portfolio Part b
-# Author: [Your Name]
-# Date: April 2026
+# Project 3 – Portfolio Part b
+# Author: Aparna Ghimire
+# Date: March 2026
 # Description: An AI-powered chatbot that uses the Hugging Face
 #              API to answer citizen questions about council
 #              services. Unlike Project 1 (keyword matching),
